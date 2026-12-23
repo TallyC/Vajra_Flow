@@ -4,8 +4,8 @@
   "description": "金剛般若波羅蜜經每日背誦小卡 · 溫故知新",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#181b20",
-  "theme_color": "#181b20",
+  "background_color": "#252627",
+  "theme_color": "#252627",
   "icons": [
     {
       "src": "apple-touch-icon.png",
